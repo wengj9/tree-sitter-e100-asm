@@ -1,0 +1,34 @@
+{
+  "$schema": "https://tree-sitter.github.io/tree-sitter/assets/schemas/config.schema.json",
+  "grammars": [
+    {
+      "name": "e100_asm",
+      "camelcase": "E100Asm",
+      "title": "E100 Assembly",
+      "scope": "source.e100_asm",
+      "file-types": [
+        "e100_asm"
+      ],
+      "injection-regex": "^e100_asm$",
+      "class-name": "TreeSitterE100Asm"
+    }
+  ],
+  "metadata": {
+    "version": "0.1.0",
+    "license": "MIT",
+    "description": "E100Asm grammar for tree-sitter",
+    "authors": [
+      {
+        "name": "James Weng",
+        "email": "wengj@umich.edu",
+        "url": "https://jamesweng.com/"
+      }
+    ],
+    "links": {
+      "repository": "https://github.com/wengj9/tree-sitter-e100-asm"
+    }
+  },
+  "bindings": {
+    "node": true
+  }
+}
